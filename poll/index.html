@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Poll</title>
+        <link rel="stylesheet" href="style.css" />
+        <script src="script.js" defer></script>
+    </head>
+
+<body>
+    <div class="app">
+        <section class="hero">
+            <span class="tag">&#9679; Live</span>
+            <h1>Do you support the DELIMITATION BILL??</h1>
+            <p class="total">Total votes: <b class="totalVotes">0</b></p>
+        </section>
+
+        <section class="card">
+            <h2>Vote share</h2>
+            <div class="chart">
+                <div class="option">
+                    <span class="label">In favour</span>
+                    <div class="bar barFavour"></div>
+                </div>
+                <div class="option">
+                    <span class="label">Against</span>
+                    <div class="bar barAgainst"></div>
+                </div>
+            </div>
+        </section>
+
+        <div class="stats">
+            <div class="stat statFavour">
+                <p class="stat-name">In favour</p>
+                <p class="stat-num favourVotes">0</p>
+            </div>
+            <div class="stat statAgainst">
+                <p class="stat-name">Against</p>
+                <p class="stat-num againstVotes">0</p>
+            </div>
+        </div>
+
+        <div class="buttons">
+            <button class="btn btnFavour">Favour</button>
+            <button class="btn btnAgainst">Against</button>
+        </div>
+    </div>
+</body>
+</html>
